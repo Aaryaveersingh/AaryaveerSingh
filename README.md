@@ -3,7 +3,7 @@
 ## About Me
 
 *  Deeply into Data Analytics, Machine Learning, and AI
-*  Aspiring Data Analyst skilled in Python, SQL, Power BI, and Data Visualization
+*  Skilled in Python, SQL, Power BI, and Data Visualization
 *  Interested in Machine Learning, Deep Learning, and Computer Vision
 *  Currently learning Streamlit, RAG applications, and deployment of ML models
 *  Love building data-driven projects and solving real-world problems
